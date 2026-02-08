@@ -1,0 +1,5 @@
+Hey! I'm shivansh.I like coding because It's interesting.
+Learning to code gave me problem-solving skills and a way to communicate with others on a technical level.
+I am a Full STACK developer,i have an Expertise in development of web application using MongoDB,Postgres,Express js,React js,Next js,Nest js 
+and Nodejs.Creating and testing Node Modules,writing test cases using jest framework,creating Restful Api,JWT for security and Authorization.
+some of other web technologies like HTML5,CSS3,JAVASCRIPT,BOOTSTRAP,Material Ui,TailWind css and StoryBook.
